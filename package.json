@@ -1,0 +1,16 @@
+{
+  "name": "prueba-puppeteer",
+  "version": "1.0.0",
+  "description": "practica de puppeteer",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "Willy",
+  "license": "ISC",
+  "dependencies": {
+    "jest": "^29.5.0",
+    "puppeteer": "^19.7.3"
+  }
+}
